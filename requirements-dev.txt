@@ -5,4 +5,4 @@
 # so CI answers first.
 numpy>=2.5.3,<3
 pytest>=9.2.0,<10
-ruff>=0.17.3,<0.18
+ruff>=0.17.6,<0.18
